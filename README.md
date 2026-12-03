@@ -1,1 +1,10 @@
-# general_instruction
+# 에이전트 공통 지침
+
+작업을 시작하기 전에 아래 목록에서 작업에 해당하는 지침을 읽고 적용한다.
+
+| 작업 | 지침 |
+| --- | --- |
+| 작업 시작, 브랜치, 커밋, PR | [Git 작업 절차](git_workflow.md) |
+| 설계, 코드리뷰, 디버깅, 코딩 | [서브에이전트 운영](subagent_workflow.md) |
+| README 작성 및 수정 | [README 작성 및 유지보수](readme_authoring.md) |
+| 문서 작성 및 수정 | [문서 윤문](writing_authoring.md) |
