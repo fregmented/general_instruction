@@ -1,9 +1,10 @@
-## Korean Document Humanization
+## Document humanization
 
-If the `humanize` skill is available, you MUST use it when writing, editing, or revising any document written wholly or partially in Korean.
+Before finalizing any document you write, edit, or revise, apply the available skill for each language in its prose. In bilingual documents, apply each skill to the prose in its language.
 
-Apply the skill before finalizing the document to ensure natural, idiomatic Korean while preserving the original meaning, technical accuracy, terminology, formatting, and intended tone.
+- Korean prose requires [$humanize-korean:humanize](C:/Users/kudny/.codex/plugins/cache/im-not-ai/humanize-korean/2.4.8/skills/humanize/SKILL.md).
+- English prose requires [$humanizer:humanizer](C:/Users/kudny/.agents/skills/humanizer/SKILL.md).
 
-This requirement applies to all Korean-language documents, regardless of their type, purpose, format, or length, including README files, technical documentation, reports, guides, specifications, and articles.
+Preserve the original meaning, technical accuracy, terminology, formatting, and intended tone. This requirement applies regardless of the document's type, purpose, format, or length.
 
-If the `humanize` skill is unavailable, proceed normally without attempting to install it.
+If a required skill is unavailable, proceed with normal editing for that language without attempting to install the skill.
