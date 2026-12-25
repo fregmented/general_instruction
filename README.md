@@ -10,4 +10,5 @@
 | 문서 작성 및 수정 | [문서 윤문](writing_authoring.md) |
 | ADR 작성 및 수정 | [ADR 작성 및 유지보수](adr_authoring.md) |
 | SRS 요구사항 작성 및 수정 | [SRS 작성 및 유지보수](srs_authoring.md) |
+| User Story 작성 및 수정 | [User Story 작성 및 유지보수](user_story_authoring.md) |
 | 이슈 인계 문서 작성 | [Handoff 작성 및 유지보수](handoff_authoring.md) |
