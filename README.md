@@ -12,3 +12,4 @@
 | SRS 요구사항 작성 및 수정 | [SRS 작성 및 유지보수](srs_authoring.md) |
 | User Story 작성 및 수정 | [User Story 작성 및 유지보수](user_story_authoring.md) |
 | 이슈 인계 문서 작성 | [Handoff 작성 및 유지보수](handoff_authoring.md) |
+| 요구사항 추적과 최초 설치 검증 | [요구사항 추적과 최초 설치 검증](requirements-traceability.md) |
